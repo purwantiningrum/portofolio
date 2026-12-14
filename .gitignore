@@ -1,0 +1,10 @@
+# dependensi dan hasil build tidak perlu diunggah (dibuat ulang otomatis)
+node_modules
+dist
+
+# file sistem / editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/settings.json
+*.log
